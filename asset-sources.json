@@ -1,5 +1,5 @@
 {
-  "description": "Screenshots supplied by the user for a Cable Studio portfolio concept. Descriptive groupings are provisional; formal project titles and credits are not verified.",
+  "description": "User-supplied screenshots, cropped to remove platform controls and optimized for a website concept. Gallery captions identify images numerically and describe only visible content.",
   "images": [
     {
       "file": "images/work-00.webp",
@@ -103,13 +103,13 @@
       "file": "images/work-07.webp",
       "provided_file": "Screenshot 2026-12-08 151103.png",
       "crop": [
-        28,
+        44,
         0,
-        581,
+        580,
         734
       ],
       "size": [
-        553,
+        536,
         734
       ]
     },
@@ -117,13 +117,13 @@
       "file": "images/work-08.webp",
       "provided_file": "Screenshot 2026-12-08 151108.png",
       "crop": [
-        30,
+        48,
         0,
-        602,
+        583,
         807
       ],
       "size": [
-        572,
+        535,
         807
       ]
     },
@@ -159,13 +159,13 @@
       "file": "images/work-11.webp",
       "provided_file": "Screenshot 2026-12-08 151126.png",
       "crop": [
-        28,
+        42,
         0,
         603,
         778
       ],
       "size": [
-        575,
+        561,
         778
       ]
     },

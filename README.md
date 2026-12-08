@@ -14,15 +14,16 @@ Open http://localhost:4174. Windows users can run `start-local.ps1`.
 
 ## Features
 
-- Animated metallic cable motif and layered hero imagery.
-- GSAP scroll-driven portfolio rail on desktop; native horizontal scrolling on mobile.
-- Six curated selections with an accessible modal viewer, thumbnails and keyboard navigation.
+- Rounded editorial grid inspired by the supplied fashion website reference.
+- Featured-image controls and direct image/contact actions.
+- A filterable gallery containing all 15 supplied images.
+- Neutral numbered captions, a modal viewer, thumbnails and keyboard navigation.
 - Verified studio email, Instagram and public team profile links.
-- Email copy action and reduced-motion controls.
+- Clipboard fallback, responsive layouts and reduced-motion controls.
 
 ## Content
 
-Images are cropped and optimized versions of user-provided screenshots; the originals remain unchanged. The descriptive selection titles are provisional and should be replaced with approved project names and credits before public launch. Contact details are based on studio-cable.com and the public cable.studio profile.
+Images are cropped and optimized user-provided screenshots; originals remain unchanged. Captions describe visible content and use image numbers, without inventing client names, project titles or production credits. Contact details are based on studio-cable.com and the public cable.studio profile. This is an initial concept for discussion.
 
 This project is separate from the City Studio Manchester concept.
 
