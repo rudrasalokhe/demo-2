@@ -1,0 +1,215 @@
+{
+  "description": "Screenshots supplied by the user for a Cable Studio portfolio concept. Descriptive groupings are provisional; formal project titles and credits are not verified.",
+  "images": [
+    {
+      "file": "images/work-00.webp",
+      "provided_file": "Screenshot 2026-12-08 151018.png",
+      "crop": [
+        2,
+        0,
+        604,
+        828
+      ],
+      "size": [
+        602,
+        828
+      ]
+    },
+    {
+      "file": "images/work-01.webp",
+      "provided_file": "Screenshot 2026-12-08 151027.png",
+      "crop": [
+        2,
+        0,
+        819,
+        614
+      ],
+      "size": [
+        817,
+        614
+      ]
+    },
+    {
+      "file": "images/work-02.webp",
+      "provided_file": "Screenshot 2026-12-08 151032.png",
+      "crop": [
+        2,
+        0,
+        749,
+        499
+      ],
+      "size": [
+        747,
+        499
+      ]
+    },
+    {
+      "file": "images/work-03.webp",
+      "provided_file": "Screenshot 2026-12-08 151035.png",
+      "crop": [
+        2,
+        0,
+        589,
+        469
+      ],
+      "size": [
+        587,
+        469
+      ]
+    },
+    {
+      "file": "images/work-04.webp",
+      "provided_file": "Screenshot 2026-12-08 151040.png",
+      "crop": [
+        2,
+        0,
+        704,
+        535
+      ],
+      "size": [
+        702,
+        535
+      ]
+    },
+    {
+      "file": "images/work-05.webp",
+      "provided_file": "Screenshot 2026-12-08 151044.png",
+      "crop": [
+        2,
+        0,
+        707,
+        524
+      ],
+      "size": [
+        705,
+        524
+      ]
+    },
+    {
+      "file": "images/work-06.webp",
+      "provided_file": "Screenshot 2026-12-08 151057.png",
+      "crop": [
+        10,
+        30,
+        579,
+        783
+      ],
+      "size": [
+        569,
+        753
+      ]
+    },
+    {
+      "file": "images/work-07.webp",
+      "provided_file": "Screenshot 2026-12-08 151103.png",
+      "crop": [
+        28,
+        0,
+        581,
+        734
+      ],
+      "size": [
+        553,
+        734
+      ]
+    },
+    {
+      "file": "images/work-08.webp",
+      "provided_file": "Screenshot 2026-12-08 151108.png",
+      "crop": [
+        30,
+        0,
+        602,
+        807
+      ],
+      "size": [
+        572,
+        807
+      ]
+    },
+    {
+      "file": "images/work-09.webp",
+      "provided_file": "Screenshot 2026-12-08 151115.png",
+      "crop": [
+        2,
+        0,
+        699,
+        778
+      ],
+      "size": [
+        697,
+        778
+      ]
+    },
+    {
+      "file": "images/work-10.webp",
+      "provided_file": "Screenshot 2026-12-08 151122.png",
+      "crop": [
+        2,
+        0,
+        588,
+        843
+      ],
+      "size": [
+        586,
+        843
+      ]
+    },
+    {
+      "file": "images/work-11.webp",
+      "provided_file": "Screenshot 2026-12-08 151126.png",
+      "crop": [
+        28,
+        0,
+        603,
+        778
+      ],
+      "size": [
+        575,
+        778
+      ]
+    },
+    {
+      "file": "images/work-12.webp",
+      "provided_file": "Screenshot 2026-12-08 151130.png",
+      "crop": [
+        28,
+        0,
+        575,
+        825
+      ],
+      "size": [
+        547,
+        825
+      ]
+    },
+    {
+      "file": "images/work-13.webp",
+      "provided_file": "Screenshot 2026-12-08 151138.png",
+      "crop": [
+        2,
+        0,
+        617,
+        844
+      ],
+      "size": [
+        615,
+        844
+      ]
+    },
+    {
+      "file": "images/work-14.webp",
+      "provided_file": "Screenshot 2026-12-08 151148.png",
+      "crop": [
+        11,
+        0,
+        649,
+        793
+      ],
+      "size": [
+        638,
+        793
+      ]
+    }
+  ]
+}
